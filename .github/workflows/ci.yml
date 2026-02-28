@@ -1,0 +1,22 @@
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Mostrar estructura del repo
+        run: |
+          echo "Archivos del repo:"
+          ls -la
+
+      - name: Simular instalación de dependencias
+        run: echo "Instalando dependencias (demo)..."
+
+      - name: Simular ejecución de pruebas
+        run: echo "Ejecutando pruebas (demo)..."
